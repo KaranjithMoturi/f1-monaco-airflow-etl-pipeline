@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+logs/
+data/raw_data/
+data/processed_data/
+
+.env
+postgres-db-volume/
+
+.vscode/
+.DS_Store
+Thumbs.dbgit init
